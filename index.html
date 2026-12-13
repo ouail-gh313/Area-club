@@ -7,6 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./area-logo.png" />
+<link rel="apple-touch-icon" href="./area-logo.png" />
   <style>
     :root {
       --aria-obsidian: #0d0e12;
@@ -115,7 +117,7 @@
     .nav-logo-wrap img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
 
@@ -369,7 +371,7 @@
     .aria-logo-frame img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
 
@@ -652,7 +654,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand">
         <div class="nav-logo-wrap">
-          <img id="navAriaLogo" alt="ARIA Music Club Logo" />
+        <img id="navAriaLogo" src="./area-logo.png" alt="ARIA Music Club Logo" />
         </div>
         <div>
           <div class="brand-title">ARIA MUSIC CLUB</div>
@@ -715,7 +717,7 @@
 
       <div class="emblem-stage">
         <div class="aria-logo-frame">
-          <img id="heroAriaLogo" alt="شعار نادي ARIA للموسيقى والإنشاد" />
+      <img id="heroAriaLogo" src="./area-logo.png" alt="شعار نادي ARIA للموسيقى والإنشاد" />
         </div>
         <div class="stage-title">ARIA MUSIC CLUB</div>
         <p class="stage-copy" data-i18n="stageCopy">
@@ -840,7 +842,7 @@
     const UNIPRO_MAIN_URL = "https://ouail-gh313.github.io/";
 
     // ضع هنا مسار أو رابط صورة شعار ARIA (مثلاً "./aria-logo.jpg" بعد وضع الصورة بجانب index.html)
-    const ARIA_LOGO_SRC = "./aria-logo.jpg";
+    const ARIA_LOGO_SRC = "./aria-logo.png";
 
     const fallbackSvgLogo = "data:image/svg+xml;utf8," + encodeURIComponent(`
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
